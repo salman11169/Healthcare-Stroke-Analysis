@@ -1,0 +1,29 @@
+# Virtual Environment
+myenv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Exclude extra documentation files
+README_AR.md
+PRESENTATION_CONTENT.md
+DESIGNER_INSTRUCTIONS.md
+QUICK_START.md
+PROJECT_SUMMARY.md
+test_setup.py
+stroke_analysis.ipynb
