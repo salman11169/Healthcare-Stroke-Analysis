@@ -119,15 +119,6 @@ Healthcare-project/
 4. Stroke rate increases dramatically with age (especially 65+)
 5. Multiple risk factors compound stroke probability
 
-### 🏆 Model Performance
-
-| Model | Accuracy | Precision | Recall | F1-Score | ROC-AUC |
-|-------|----------|-----------|--------|----------|---------|
-| Logistic Regression | ~95% | Variable | Variable | Variable | ~0.85 |
-| Decision Tree | ~95% | Variable | Variable | Variable | ~0.75 |
-| Random Forest | ~95% | Variable | Variable | Variable | ~0.85 |
-
-*Note: Exact metrics will be displayed after running the analysis*
 
 ### 💡 Recommendations
 
