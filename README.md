@@ -138,11 +138,6 @@ Healthcare-project/
 - **Scikit-learn**: Machine learning models
 - **SciPy**: Statistical analysis
 
-### 📝 Submission
-
-- **Python Code**: [Upload to Kaggle]
-- **Documentation**: This README and code comments
-
 ### 📧 Contact
 
 **Salman Abdullah Ahmed**  
